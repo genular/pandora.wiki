@@ -1,1 +1,1 @@
-Welcome to the simon-frontend wiki!
+Welcome to the simon wiki!
